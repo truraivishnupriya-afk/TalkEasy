@@ -1,4 +1,4 @@
-from fastapi import FastAPI, UploadFile, File
+﻿from fastapi import FastAPI, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse, JSONResponse
 
@@ -30,6 +30,7 @@ app = FastAPI(title="TalkEasy Backend")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://talk-easy-blush.vercel.app",
         "http://localhost:5173",
         "http://127.0.0.1:5173"
     ],
@@ -183,3 +184,4 @@ async def text_to_speech(request: SpeechRequest):
             status_code=500,
             content={"error": str(error)}
         )
+
