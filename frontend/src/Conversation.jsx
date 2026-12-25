@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+﻿import { useRef, useState } from "react";
 import "./Conversation.css";
 
 function Conversation({ language, onBack }) {
@@ -16,7 +16,7 @@ function Conversation({ language, onBack }) {
   const chunksRef = useRef([]);
   const playbackRef = useRef(null);
 
-  const API_URL = "http://127.0.0.1:8000";
+  const API_URL = "https://talkeasy-ziwv.onrender.com";
 
   // START RECORDING
   async function startRecording() {
@@ -324,7 +324,7 @@ function Conversation({ language, onBack }) {
             className="back-button"
             onClick={onBack}
           >
-            ←
+            â†
           </button>
 
           <div>
@@ -347,7 +347,7 @@ function Conversation({ language, onBack }) {
           </div>
 
           <span className="language-arrow">
-            ⇄
+            â‡„
           </span>
 
           <div>
@@ -372,7 +372,7 @@ function Conversation({ language, onBack }) {
             <div className="empty-chat">
 
               <div className="chat-icon">
-                💬
+                ðŸ’¬
               </div>
 
               <h3>
@@ -414,8 +414,8 @@ function Conversation({ language, onBack }) {
 
               <div className="translation-label">
 
-                ↓ {message.originalLanguage}
-                {" → "}
+                â†“ {message.originalLanguage}
+                {" â†’ "}
                 {message.translatedLanguage}
 
               </div>
@@ -441,7 +441,7 @@ function Conversation({ language, onBack }) {
                 >
                   {voiceLoading
                     ? "Generating voice..."
-                    : "🔊 Listen to translation"}
+                    : "ðŸ”Š Listen to translation"}
                 </button>
 
               </div>
@@ -476,7 +476,7 @@ function Conversation({ language, onBack }) {
             disabled={loading}
           >
 
-            {recording ? "⏹" : "🎙️"}
+            {recording ? "â¹" : "ðŸŽ™ï¸"}
 
           </button>
 
